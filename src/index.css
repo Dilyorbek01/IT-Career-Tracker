@@ -22,7 +22,7 @@ h1 {
   color: #0f172a;
 }
 
-/* 4 ta alohida statistika qutisi */
+
 .stats {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
@@ -41,7 +41,6 @@ h1 {
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
 }
 
-/* Filtr tugmalari */
 .filters {
   display: flex;
   gap: 10px;
@@ -62,7 +61,7 @@ h1 {
   background: #e2e8f0;
 }
 
-/* Forma alohida qutida va inputlar teng kenglikda */
+
 .job-form {
   display: flex;
   gap: 12px;
@@ -104,7 +103,7 @@ h1 {
   background: #1d4ed8;
 }
 
-/* Har bir vakansiya alohida qutida */
+
 .job-card {
   display: flex;
   justify-content: space-between;
